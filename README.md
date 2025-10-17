@@ -57,7 +57,6 @@ Task 3: NLP with spaCy for named entity recognition and sentiment analysis on Am
 
 Ethics & Optimization: Discussion on potential biases and troubleshooting approaches.
 
-Bonus Task (Optional): Deployment of MNIST classifier using Streamlit or Flask.
 
 Results:
 
@@ -78,4 +77,5 @@ Scikit-learn: https://scikit-learn.org/
 spaCy: https://spacy.io/
 
 Kaggle Datasets: https://www.kaggle.com/
+
 
